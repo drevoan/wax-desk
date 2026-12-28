@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wax Desk: help</title>
+<meta name="description" content="Help for Wax Desk, an iPhone app for your vinyl collection.">
+<link rel="icon" href="icon.png">
+<style>
+:root{color-scheme:light;--paper:#f1e9d6;--ink:#2b1b11;--soft:#5e4530;--red:#992917;--walnut:#3a2114}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 ui-serif,"New York",Georgia,serif}
+.room{height:44vh;min-height:260px;background:var(--walnut) url(room.jpg) 50% 28%/cover}
+main{max-width:660px;margin:0 auto;padding:36px 20px 56px}
+nav{display:flex;gap:24px;margin-bottom:28px}
+nav a{padding:10px 0;color:var(--soft)}
+nav a[aria-current]{color:var(--ink);font-weight:600;text-decoration:none}
+h1{font-size:clamp(34px,6vw,48px);line-height:1.08;margin:0 0 16px;text-wrap:balance}
+h2{font-size:22px;line-height:1.25;margin:36px 0 8px}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:20px}
+li{margin-bottom:10px}
+a{color:var(--red);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.write{display:inline-block;margin:8px 0 4px;padding:13px 22px;background:var(--red);color:#fff;border-radius:6px;text-decoration:none;font-weight:600}
+footer{margin-top:48px;padding-top:18px;border-top:1px solid #5e453061;color:var(--soft);font-size:15px}
+@media(min-width:900px){
+body{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr)}
+.room{position:sticky;top:0;height:100vh;background-position:50% 45%}
+main{margin:0;padding:56px 6vw 72px}
+}
+</style>
+</head>
+<body>
+<div class="room" role="img" aria-label="The room in Wax Desk: a shelf of records above a turntable, all in walnut"></div>
+<main>
+<nav aria-label="Pages"><a href="index.html" aria-current=page>Help</a><a href="privacy.html">Privacy</a></nav>
+<h1>Wax Desk</h1>
+<p>Your vinyl collection as a lamp-lit room on your iPhone. If something does not work, or you miss something, write to me. I make the app alone and read every message.</p>
+<p><a class="write" href="mailto:info@cargodisk.com?subject=Wax%20Desk">Write to info@cargodisk.com</a></p>
+<h2>A record does not play</h2>
+<p>Playing needs an Apple Music subscription and your permission. If you said no to it, open the Settings app, tap Apps, then Wax Desk, and allow Apple Music. Some albums are not in Apple Music. The record then turns silently, and a card says why.</p>
+<p>You can also tap “It Plays Somewhere Else” and play the real record, or tap “Open in Spotify”. The record in the app then only keeps time.</p>
+<h2>The search finds nothing, or takes long</h2>
+<p>The record database is sometimes busy, and a search can take up to half a minute. If nothing comes, try again a little later, or try the catalog number from the spine of the sleeve.</p>
+<p>For more records on vinyl, choose “Connect Discogs” on the card “Add a Record”. It asks for a key of your own, which is free at Discogs.</p>
+<h2>A cover is missing or wrong</h2>
+<p>Turn the record over, open its card and tap “Photograph the Cover” or “Look Again”. Your photo stays on your iPhone.</p>
+<h2>Removing a record</h2>
+<p>Pull the record out, turn it over and tap the tag “Remove from the shelf”. The app asks before it removes anything.</p>
+<h2>A new iPhone</h2>
+<p>There is no cloud sync. Your collection is saved on your iPhone and can be part of the back-up you make of it. Deleting the app deletes the collection.</p>
+<h2>What it runs on</h2>
+<p>An iPhone with iOS 27, held upright. There is no version for iPad or Android.</p>
+<footer>© 2026 Oscar Villamizar. Wax Desk is not affiliated with or endorsed by Apple, Spotify, Discogs or MetaBrainz.</footer>
+</main>
+</body>
+</html>
